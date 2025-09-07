@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impossible Facts</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #232526, #414345);
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  h1 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    color: #ff3f6c;
+  }
+  .fact-card {
+    background: rgba(255,255,255,0.05);
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 1.3rem;
+    max-width: 600px;
+    transition: transform 0.3s, background 0.3s;
+    cursor: pointer;
+  }
+  .fact-card:hover {
+    transform: scale(1.03);
+    background: rgba(255,255,255,0.12);
+  }
+  button {
+    margin-top: 40px;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background: #ff3f6c;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    transition: transform 0.2s;
+  }
+  button:hover {
+    transform: scale(1.05);
+  }
+</style>
+</head>
+<body>
+
+<h1>Impossible Facts</h1>
+
+<div class="fact-card">🍌 Bananas are radioactive – a tiny amount of potassium-40 exists in them, harmless but surprising!</div>
+<div class="fact-card">🧪 Your stomach digests itself – hydrochloric acid is strong enough, but a protective mucus layer saves it!</div>
+<div class="fact-card">💩 Wombats produce cube-shaped poop – it doesn’t roll away and marks their territory perfectly!</div>
+<div class="fact-card">🐙 Octopuses have three hearts and nine brains – one brain per arm plus a central brain!</div>
+<div class="fact-card">🌌 Humans can survive ~15 seconds in space without a suit, but holding your breath is deadly!</div>
+
+<button onclick="goToNext()">Reveal the Next Challenge</button>
+
+<script>
+  function goToNext() {
+    window.location.href = "https://5thsite.vercel.app"; // Site 5 link
+  }
+</script>
+
+</body>
+</html>
